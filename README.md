@@ -1,50 +1,96 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+
+## DATE: 02-12-2026
+
 ## AIM:
+
 To create a 3D model from given orthographic projection.
 
 ## REQUIREMENTS:
+
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+### STEP 1:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Open Fusion 360 and create a new design. Select Create Sketch and choose the required plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+![Create Sketch](createsketch.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### STEP 2:
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+Refer to the given orthographic drawing and draw the curved main profile with a radius of 110 mm. Draw the rectangular opening using the Rectangle tool.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![Rectangle Tool](createsketchrec.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+### STEP 3:
 
-7.	Use extrude option to convert 3D model from sketch
+Remove the unwanted lines using the Trim tool and complete the required sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+![Modify Sketch](modifysketch.png)
 
+### STEP 4:
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+Click on Finish Sketch and extrude the required profile by 150 mm to form the main solid body.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+![Finish Sketch](finish%20sketch.png)
+
+![Extrude Tool](createsol.png)
+
+### STEP 5:
+
+Create a sketch for the side supports with rounded ends of radius 60 mm. Finish the sketch and extrude the supports by 30 mm.
+
+![Extrude Settings](extrude.png)
+
+### STEP 6:
+
+Draw circles of diameter 40 mm on both side supports. Use Extrude Cut to create the holes.
+
+![Circle Tool](createsketchcir.png)
+
+### STEP 7:
+
+Create a circular sketch of diameter 20 mm at the centre of the upper portion using a suitable sketch plane. Use the Cut operation to form the top hole.
+
+### STEP 8:
+
+Check the dimensions of the completed model using the Measure option under Inspect.
+
+![Inspect Tool](inspect.png)
+
+### STEP 9:
+
+Switch to Drawing mode by selecting Drawing from Design.
+
+![Drawing Mode](design.png)
+
+### STEP 10:
+
+Select ISO standard, millimetres as the unit and A3 as the sheet size. Place the required views, add dimensions and save the final drawing.
+
+![Create Drawing](createdesign.png)
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+![Given Orthographic Projection](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
 
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+### 3D SOLID MODEL
 
+![Final 3D Model](3d3.png)
+
+### ENGINEERING DRAWING
+
+![Final Engineering Drawing](designd.png)
+
+## RESULT:
+
+Thus, 3D model is created from orthographic projection.
 
 
